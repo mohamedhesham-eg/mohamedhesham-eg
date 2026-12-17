@@ -1,16 +1,23 @@
-## Hi there 👋
+# Mohamed Hesham
 
-<!--
-**mohamedhesham-eg/mohamedhesham-eg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer**
 
-Here are some ideas to get you started:
+I design and build web applications end to end. I work in JavaScript on Cloudflare Workers, with a D1 (SQL) database behind them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Live products
+
+| Product | What it is | Link |
+| --- | --- | --- |
+| Wegora | German learning app | https://wegora.pages.dev |
+| RASEED | Bookkeeping app built for a client | https://raseed-app.pages.dev |
+| Barmagty | Programming lessons platform for students | https://barmagty.pages.dev |
+| Daftary | Personal expense tracker | https://daftary-app.pages.dev |
+| Nahj | Platform for teachers and tutoring centres, in active development | https://ui.nahj.workers.dev |
+
+## Stack
+
+JavaScript, HTML, CSS, Node.js, Cloudflare Workers, D1 (SQL), Git.
+
+## Contact
+
+mohamedeldahshory832@gmail.com · Banha, Egypt
